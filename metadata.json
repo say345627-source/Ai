@@ -1,0 +1,6 @@
+{
+  "name": "AI Assistant Chat",
+  "description": "Native Android AI Assistant with online Gemini AI and instant offline demo fallback mode, quick prompts, and response length controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
